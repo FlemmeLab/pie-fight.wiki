@@ -1,6 +1,4 @@
 
-# > Differents types d'objets :
-
 ## Tartes :
  - Citron meringuée : ``Arme de base``
  - Tarte à la merde : ``Donne un effets de mauvaise odeurs à la personne touché (le joueur est donc visible de plus loin)``
