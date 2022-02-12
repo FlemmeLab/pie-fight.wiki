@@ -10,7 +10,7 @@
  - Muffin confiture de fraise : ``Créé une zone ou les joueurs sont ralentit``
  - Space Muffin : ``Créé une zone ou les joueurs sont défoncés``
  - Muffin glacé : ``Créé une zone ou les joueurs glisse``
- - muffin cramé : ``Créé une zone de fumée`` 
+ - Muffin cramé : ``Créé une zone de fumée`` 
 
 ## Serviettes :
 
