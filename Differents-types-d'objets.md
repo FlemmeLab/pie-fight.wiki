@@ -2,6 +2,7 @@
 ## Tartes :
  - Citron meringuée : ``Arme de base``
  - Tarte à la merde : ``Donne un effets de mauvaise odeurs à la personne touché (le joueur est donc visible de plus loin)``
+ - Tarte au pomme (Americain Pie) :
  - Tarte glacé : ``Gèle le joueur sur place``  
  - Tarte cramé : ``Enfume le joueur``
  - Tarte à la merde : ``Le joueur touché "pue" et est plus facilement visible de loin``
