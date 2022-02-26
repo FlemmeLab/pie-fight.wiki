@@ -14,7 +14,7 @@ Les points de vie des joueurs sont illustrés par un effet "confiture" sur la vi
 - Bourré : `Le joueur perds légèrement contrôle de sont personnage et titube` 
 - Défoncé : `Applique un filtre sur la vision du joueur qui change les couleurs`
 - Collant : `Ralentit le joueur` 
-Poison : `` 
+- Poison : `` 
 
 ### Sur le terrain : 
 
